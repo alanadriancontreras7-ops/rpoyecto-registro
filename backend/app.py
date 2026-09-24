@@ -33,7 +33,7 @@ def consulta_general():
             data.append({'id_baul': row[0], 'plataforma': row[1], 'usuario': row[2], 'clave': row[3]})
         cur.close()
         conn.close()
-        return jsonify({'baul': data, 'mensaje': 'Baul de contraseñas'})
+        return jsonify(data)
     except Exception as ex:
         print(ex)
         return jsonify({'mensaje': 'Error'})
